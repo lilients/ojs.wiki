@@ -1,5 +1,3 @@
-# File versioning in OJS
-
 ## Enabling file versioning
 To enable and disable the versioning globally set versioning=on at the general section.
 
