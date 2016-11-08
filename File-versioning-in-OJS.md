@@ -5,8 +5,8 @@ To enable and disable the file versioning globally set versioning=on at the gene
 
 `versioning = On`
 
-When file versioning is enabled in the config there will be a new tab "versioning" at the journal settings, where the file versioning can be enabled per journal.
-The new tab "versioning" will be used for further versioning settings later, like an info text about versioning at this journal and default settings.
+When file versioning is enabled in the config there will be a new tab _versioning _at the journal settings, where the file versioning can be enabled per journal.
+The new tab _versioning _will be used for further versioning settings later, like an info text about versioning at this journal and default settings.
 Disabling the file versioning at the journal settings or in the config will hide the old versions at the frontend. The files will remain at the server.
 
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_journal-settings.png)
