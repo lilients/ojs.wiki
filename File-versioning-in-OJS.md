@@ -11,11 +11,13 @@ Disabling the file versioning at the journal settings will hide the old versions
 
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_journal-settings.png)
 
-## Uploading file revisions
+## Uploading file version
 
-To upload a file revision, the user can simply overwrite the current galley file. 
+To upload a file version, the user can simply overwrite the current galley file. 
 
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_change-file.png)
+
+Old file versions can be viewed at the backend at the _Editorial History_.
 
 ## Displaying older versions at the frontend
 
