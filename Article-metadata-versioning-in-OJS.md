@@ -8,6 +8,11 @@ Old versions are displayed in a dropdown. They can not be edited again.
 
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_dropdown.png )
 
+# Versioned metadata
+The following metadata can be changed at a new version: prefix, title, subtitle, abstract, contributors.
+TODO: date_published, cover image 
+Extended submission metadata will not be considered.
+
 # Display of versions at the frontend
 
 Only the current version is linked at the toc of the issue. Old versions of the article are displayed at the article page.
