@@ -1,6 +1,6 @@
 # Create new article version
 
-New article metadata versions can be created at the metadata tab of the submission.
+New article metadata versions can be created at the metadata tab of the submission. The checkbox is only displayed if the article has been published and if versioning is enabled for the journal (see also https://github.com/lilients/ojs/wiki/File-versioning-in-OJS). 
 
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_saveAsNew.png )
 
