@@ -1,16 +1,23 @@
-
 # Create new article version
 
-possiblity to save article versions as new versions at the backend
+New article metadata versions can be created at the metadata tab of the submission.
 
-read only view of old article versions at the backend
+![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_saveAsNew.png )
 
+Old versions are displayed in a dropdown. They can not be edited again. 
+
+![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_dropdown.png )
 
 # Display of versions at the frontend
 
-link to previous and recent article versions at the article page
+Only the current version is linked at the toc of the issue. Old versions of the article are displayed at the article page.
 
-only the current version is linked at the toc of the issue
+![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_versionHistory.png )
 
-extension of the url structure for articles and files to display old versions at the frontend
+The (not yet final) url structure looks like this:
+* current version: .../article/view/[articleId]
+* old versions: .../article/version/[articleId]/[version]
 
+Old article versions display the article with the according metadata of this version. At the top of the page there is a hint with a link to the current version.
+
+![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_oldArticle.png )
