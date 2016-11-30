@@ -2,8 +2,8 @@ To allow the publication of a new version of an article, the project OJS-de.net 
 The versioning can be used for published articles and their files. 
 
 The changes are as follows:
-* journal setting: enable/disable versioning 
-* display of file versions at the frontend
+* journal setting: enable/disable versioning (see [File versioning in OJS](https://github.com/lilients/ojs/wiki/File-versioning-in-OJS))
+* display of file versions at the frontend (see [File versioning in OJS](https://github.com/lilients/ojs/wiki/File-versioning-in-OJS))
 * possiblity to save article versions as new versions at the backend
 * read only view of old article versions at the backend
 * link to previous and recent article versions at the article page 
