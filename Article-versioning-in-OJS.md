@@ -1,6 +1,6 @@
 # Create new article version
 
-New article metadata versions can be created at the metadata tab of the submission. The checkbox is only displayed if the article has been published and if versioning is enabled for the journal (see also https://github.com/lilients/ojs/wiki/File-versioning-in-OJS). 
+If the article has been published and the versioning is enabled for the journal (see also https://github.com/lilients/ojs/wiki/File-versioning-in-OJS) an article version can be created by saving the metadata of the article as a new version. New article metadata versions can be created at the metadata tab of the submission with the checkbox _save as new version_ is.
 
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_saveAsNew.png )
 
@@ -10,16 +10,19 @@ Old versions are displayed in a dropdown. They can not be edited again.
 
 ## Versioned metadata
 The following metadata can be changed at a new version: prefix, title, subtitle, abstract, contributors.
+
 TODO: date_published, cover image 
-Extended submission metadata will not be considered.
+
+Extended submission metadata will not be considered (e.g. keywords, subject, language, etc.).
 
 # Display of versions at the frontend
 
-Only the current version is linked at the toc of the issue. Old versions of the article are displayed at the article page.
+Only the current version of the article is linked at the table of contents of the issue. Old versions of the article are displayed at the article page.
 
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_versionHistory.png )
 
-Old article versions display the article with the according metadata of this version. At the top of the page there is a hint with a link to the current version.
+Each article version is being displayed at an article page with the corresponding metadata of the version. 
+Old versions have an indication and link to the current version of the article.
 
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_oldArticle.png )
 
