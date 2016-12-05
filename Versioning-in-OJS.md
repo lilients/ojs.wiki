@@ -1,4 +1,4 @@
-To allow the publication of a new version of an article, the project OJS-de.net contributes code to the OJS core. 
+To allow the publication of a new version of a published article, the project [OJS-de.net](http://www.ojs-de.net/) contributes code to the OJS core. 
 The versioning can be used for published articles and their files. 
 
 Features:
@@ -10,3 +10,6 @@ Features:
 * only the current version is linked at the table of content of the issue (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
 * extension of the url structure for articles and files to display old versions at the frontend (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
 * Plugins and interfaces that use metadata will be adapted soon by the project OJS-de.net.
+
+Open tasks:
+https://github.com/lilients/ojs/projects/1
