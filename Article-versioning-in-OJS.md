@@ -17,7 +17,7 @@ Extended submission metadata will not be considered (e.g. keywords, subject, lan
 
 # Display of versions at the frontend
 
-Only the current version of the article is linked at the table of contents of the issue. Old versions of the article are displayed at the article page.
+Only the current version of the article is linked at the table of contents of the issue. Old versions of the article are displayed at the article page. [Example](http://ojs-test.cedis.fu-berlin.de/ojsde-versioning-new/index.php/test/article/version/3/1)
 
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_versionHistory.png )
 
