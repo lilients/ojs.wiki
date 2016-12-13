@@ -1,5 +1,7 @@
 To allow the publication of a new version of a published article, the project [OJS-de.net](http://www.ojs-de.net/) contributes code to the OJS core. 
+
 The versioning can be used for published articles and their files. 
+
 Creating a file version does not update the metadata of the article. Therefore users should be encouraged to create a new article version for each change at the files as well. 
 
 Features:
