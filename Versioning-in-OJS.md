@@ -4,6 +4,8 @@ The versioning can be used for published articles and their files.
 
 Creating a file version does not update the metadata of the article. Therefore users should be encouraged to create a new article version for each change at the files as well. 
 
+Changes at the recently published version are allowed. Older versions are read only.
+
 Features:
 * enable/disable versioning at journal setting (see [File versioning in OJS](https://github.com/lilients/ojs/wiki/File-versioning-in-OJS))
 * display of file versions at the frontend (see [File versioning in OJS](https://github.com/lilients/ojs/wiki/File-versioning-in-OJS))
@@ -15,7 +17,7 @@ Features:
 
 Open tasks:
 * plugins and interfaces that use metadata 
-* connecting fileversions with article metadata versions
+* connecting file versions with article metadata versions
 * DOIs
 * finalize URL structure
 
