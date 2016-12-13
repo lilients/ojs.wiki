@@ -11,7 +11,7 @@ Old versions are displayed in a dropdown. They can not be edited again.
 ## Versioned metadata
 The following metadata can be changed at a new version: prefix, title, subtitle, abstract, contributors.
 
-TODO: date_published, cover image 
+TODO: date_published, cover image, DOI
 
 Extended submission metadata will not be considered (e.g. keywords, subject, language, etc.).
 
