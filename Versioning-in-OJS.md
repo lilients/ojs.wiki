@@ -10,7 +10,11 @@ Features:
 * link to previous and current article versions at the article page (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
 * only the current version is linked at the table of content of the issue (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
 * extension of the url structure for articles and files to display old versions at the frontend (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
-* Plugins and interfaces that use metadata will be adapted soon by the project OJS-de.net.
 
 Open tasks:
-https://github.com/lilients/ojs/projects/1
+* plugins and interfaces that use metadata 
+* connecting fileversions with article metadata versions
+* DOIs
+* finalize URL structure
+
+see also https://github.com/lilients/ojs/projects/1
