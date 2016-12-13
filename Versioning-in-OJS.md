@@ -20,3 +20,7 @@ Open tasks:
 * finalize URL structure
 
 see also https://github.com/lilients/ojs/projects/1
+
+Future features:
+* display diffs
+* mark major and minor versions
