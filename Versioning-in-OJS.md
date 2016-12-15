@@ -15,14 +15,12 @@ Features:
 * only the current version is linked at the table of content of the issue (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
 * extension of the url structure for articles and files to display old versions at the frontend (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
 
-Open tasks:
-* plugins and interfaces that use metadata 
-* connecting file versions with article metadata versions
+[Open tasks](https://github.com/lilients/ojs/projects/1)
+* connecting file versions with article metadata versions (tab view presented at [this issue](https://github.com/pkp/pkp-lib/issues/2072))
 * DOIs
 * finalize URL structure
+* upate plugins and interfaces that use metadata 
 
-see also https://github.com/lilients/ojs/projects/1
-
-Future features:
-* display diffs
-* mark major and minor versions
+Possible future features:
+* display diffs (compare changes on text level)
+* mark major and minor versions (versions could be handled differently e.g. display at home page)
