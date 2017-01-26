@@ -1,17 +1,26 @@
+## Enabling versioning
+To enable and disable the versioning for the journal go to journal settings and open the tab _versioning_. Disabling the  versioning at the journal settings will only hide the old versions at the frontend. The files will remain at the server.
+
+![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_journal-settings.png)
+
+The new tab _versioning_ will be used for further versioning settings later, like an info text about versioning at this journal and default settings.
+
 # Create new article version
 
-If the article has been published and the versioning is enabled for the journal (see also https://github.com/lilients/ojs/wiki/File-versioning-in-OJS) an article version can be created by saving the metadata of the article as a new version. New article metadata versions can be created at the metadata tab of the submission with the checkbox _save as new version_ is.
+If the article has been published and the versioning is enabled for the journal an article version can be created by saving the metadata of the article as a new version. New article metadata versions can be created at the production stage of the submission with the button new version. Old versions are displayed in tab view. They can not be edited again. 
 
-![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_saveAsNew.png )
+![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_tab.png )
 
-Old versions are displayed in a dropdown. They can not be edited again. 
+The metadata view at the top of the page will always display the metadata of the most recent article version. The metadata of each version can be viewed at the version tab. "Schedule for publication" is also displayed for each version.
 
-![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_dropdown.png )
+The conversation is not bound to a specific version.
+
+TODO: display production ready files for each version
 
 ## Versioned metadata
-The following metadata can be changed at a new version: prefix, title, subtitle, abstract, contributors.
+The following metadata can be changed at a new version: prefix, title, subtitle, abstract, contributors, date_published.
 
-TODO: date_published, cover image, DOI
+TODO: cover image, DOI
 
 Extended submission metadata will not be considered (e.g. keywords, subject, language, etc.).
 
