@@ -36,6 +36,10 @@ Old versions have an indication and link to the current version of the article.
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_oldArticle.png )
 
 ## URL structure
-The (not yet final) url structure looks like this:
-* current version: .../article/view/[articleId]
-* old versions: .../article/version/[articleId]/[version]
+The url structure looks like this:
+* current article version: .../article/view/[articleId]
+* old article version: .../article/version/[articleId]/[version]
+* current galley version: .../article/view/[articleId]/[galleyId]
+* old galley version: .../article/version/[articleId]/[version]/[galleyId]
+
+
