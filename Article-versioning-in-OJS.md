@@ -28,12 +28,12 @@ Extended submission metadata will not be considered (e.g. keywords, subject, lan
 
 Only the current version of the article is linked at the table of contents of the issue. Old versions of the article are displayed at the article page. [Example](http://ojs-test.cedis.fu-berlin.de/ojsde-versioning-new/index.php/test/article/version/3/1)
 
-![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_versionHistory.PNG)
+![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_frontend-latest.png)
 
 Each article version is being displayed at an article page with the corresponding metadata of the version. 
 Old versions have an indication and link to the current version of the article.
 
-![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_oldArticle.PNG)
+![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_frontend-old.png)
 
 
 
