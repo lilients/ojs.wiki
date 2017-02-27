@@ -2,7 +2,7 @@ To allow the publication of a new version of a published article, the project [O
 
 The versioning can be used for published articles and their files.
 
-To new version will contain a copy of all relevant data of the previsous version, except the publication date.
+New versions will contain a copy of all relevant data of the previsous version, except the publication date.
 
 Changes at the recently published version are allowed. Older versions are read only.
 
@@ -16,8 +16,9 @@ Features:
 
 [Open tasks](https://github.com/lilients/ojs/projects/1)
 * DOIs
-* upate plugins and interfaces that use metadata 
+* upate plugins and interfaces that use metadata
 
 Possible future features:
+* display production ready files for each version
 * display diffs (compare changes on text level)
 * mark major and minor versions (versions could be handled differently e.g. display at home page)
