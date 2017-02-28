@@ -2,17 +2,17 @@ To allow the publication of a new version of a published article, the project [O
 
 The versioning can be used for published articles and their files.
 
-New versions will contain a copy of all relevant data of the previsous version, except the publication date.
-
-Changes at the recently published version are allowed. Older versions are read only.
-
-Features:
-* enable/disable versioning at journal setting (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
-* possiblity to save article versions as new article metadata versions at the backend (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
-* read only view of old article metadata versions at the backend (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
-* link to previous and current article versions at the article page (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
-* only the current version is linked at the table of content of the issue (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
-* extension of the url structure for articles and files to display old versions at the frontend (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS))
+Features (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS)):
+* enable/disable versioning at journal setting 
+* new unpublished article version can be created at the production stage via button
+* new versions will contain a copy of all relevant data of the previsous version, except the publication date
+* new version can be edited and published when finished
+* changes at the recently published version are allowed - old versions are read only
+* each article version has an own article page
+* all article versions are linked at the article page as version history
+* view of old article versions have additionally a link to the current article version
+* issues table of content displays only the current version 
+* extension of the url structure to display old versions at the frontend
 
 [Open tasks](https://github.com/lilients/ojs/projects/1)
 * DOIs
