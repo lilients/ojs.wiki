@@ -1,30 +1,32 @@
 ## Enabling versioning
-To enable and disable the versioning for the journal go to journal settings and open the tab _versioning_. Disabling the  versioning at the journal settings will only hide the old versions at the frontend. The files will remain at the server.
+To enable and disable the versioning for the journal go to distribution settings and open the tab _versioning_. Disabling the  versioning will only hide the old versions at the frontend. The files will remain at the server. 
 
-![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_journal-settings.png)
+![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_settings.png)
 
-The new tab _versioning_ will be used for further versioning settings later, like an info text about versioning at this journal and default settings.
+You can also enter a text about the versioning, that will be displayed at about.
+
+![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_policy.png)
 
 # Create new article version
 
-If the versioning is enabled for the journal and the article has been published (scheduled for publication) and new article  version can be created at the production stage of the submission with the button new version.
+If the versioning is enabled for the journal and the article has been published (scheduled for publication) a new article  version can be created at the production stage of the submission. Old versions are will be displayed in a tab view and can not be edited again.
 
-The new version is displayed at a new tab and contains all metadata of the previous version except the publication date. The new version can be edited and published when ready.
+A click on the button new version creates a new unpublished version of the article. The new version is displayed at a new tab and contains all metadata of the previous version except the publication date. The new version can be edited and published when ready.
+
+![versioning_tab_unpublished](https://raw.githubusercontent.com/lilients/img/master/versioning_tab_unpublished.png)
 
 To prevent errors the button new version is only displayed if the recent version has been published.
-
-Old versions are displayed in tab view. They can not be edited again. 
 
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_tab.png )
 
 The metadata view at the top of the page will always display the metadata of the most recent article version. The metadata of each version can be viewed at the version tab. "Schedule for publication" is also displayed for each version.
 
-The conversation is not bound to a specific version.
+The conversation at the bottom of the page is not bound to a specific version.
 
 TODO: display production ready files for each version
 
 ## Versioned metadata
-The following metadata can be changed at a new version: prefix, title, subtitle, abstract, contributors, date_published.
+The following metadata can be changed at a new version: prefix, title, subtitle, abstract, contributors, date_published, licence.
 
 TODO: cover image, DOI
 
