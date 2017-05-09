@@ -21,16 +21,12 @@ To prevent errors the button new version is only displayed if the recent version
 
 The metadata view at the top of the page will always display the metadata of the most recent article version. The metadata of each version can be viewed at the version tab. "Schedule for publication" is also displayed for each version.
 
-The conversation at the bottom of the page is not bound to a specific version.
-
-TODO: display production ready files for each version
+The conversation at the bottom of the page is not bound to a specific version. As well as the production ready files.
 
 ## Versioned metadata
-The following metadata can be changed at a new version: prefix, title, subtitle, abstract, contributors, date_published, licence.
+The following metadata can be changed at a new version: prefix, title, subtitle, abstract, contributors, date_published, licence. DOIs are generated with a version number.
 
-TODO: cover image, DOI
-
-Extended submission metadata will not be considered (e.g. keywords, subject, language, etc.).
+Extended submission metadata will not be considered (e.g. keywords, subject, language, etc.). Also the cover image is currently only stored for the article and not for each version.
 
 # Display of versions at the frontend
 
