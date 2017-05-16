@@ -13,9 +13,9 @@ Features (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/A
 * view of old article versions have additionally a link to the current article version
 * issues table of content displays only the current version 
 * extension of the url structure to display old versions at the frontend
+* DOIs
 
 [Open tasks](https://github.com/lilients/ojs/projects/1)
-* DOIs
 * upate plugins and interfaces that use metadata
 
 Possible future features:
