@@ -2,6 +2,8 @@ To allow the publication of a new version of a published article, the project [O
 
 The versioning can be used for published articles and their files.
 
+Technical description: https://pkp.sfu.ca/wiki/index.php?title=Versioning
+
 Features (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS)):
 * enable/disable versioning at journal setting 
 * new unpublished article version can be created at the production stage via button
