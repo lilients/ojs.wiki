@@ -47,3 +47,7 @@ The URL structure of the current article is unchanged (backward compatability) b
 * old article version: .../article/version/[articleId]/[version]
 * current galley version: .../article/view/[articleId]/[galleyId]
 * old galley version: .../article/version/[articleId]/[version]/[galleyId]
+
+## Google Scholar 
+
+As each version is displayed at its own article page, the metadata for GoogleScholar (in dublin core) displays also the metadata of this version.
