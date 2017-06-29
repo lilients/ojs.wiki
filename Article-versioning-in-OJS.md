@@ -39,6 +39,14 @@ Old versions have an indication and link to the current version of the article.
 
 ![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_frontend-old.png)
 
+## Citation formats
+
+The metadata of the displayed version is also displayed at the "How to Cite" block.
+
+![citation](https://raw.githubusercontent.com/lilients/img/master/versioning_howToCite1.png)
+
+If there is a URL in the citation stile, it will always display the URL with version number or the doi of this version. This way the correct version will be cited.
+
 ## URL structure
 
 The URL structure of the current article is unchanged (backward compatability) but there is a link with the version number as well. Old versions can only be accessed via the version URL.
