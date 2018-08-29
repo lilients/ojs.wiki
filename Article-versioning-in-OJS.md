@@ -1,8 +1,8 @@
 # Create new article version
 
-If an article has been published (scheduled for publication) a new article version can be created at the production stage of the submission. Old versions are will be displayed in a tab view and can not be edited again.
+If an article has been published (scheduled for publication) a new article version can be created at the production stage of the submission. Old versions are displayed in a tab view and can not be edited again.
 
-A click on the button new version creates a new unpublished version of the article. The new version is displayed at a new tab and contains all metadata of the previous version except the publication date. The new version can be edited and published when ready.
+A click on the button _new version_ creates a new unpublished version of the article. The new version is displayed at a new tab and contains all metadata of the previous version except the publication date. The new version can be edited and published when ready.
 
 ![versioning_tab_unpublished](https://raw.githubusercontent.com/lilients/img/master/versioning_tab_unpublished.png)
 
@@ -18,6 +18,12 @@ The conversation at the bottom of the page is not bound to a specific version. A
 The following metadata can be changed at a new version: prefix, title, subtitle, abstract, contributors, date_published, licence. DOIs are generated with a version number.
 
 Extended submission metadata will not be considered (e.g. keywords, subject, language, etc.). Also the cover image is currently only stored for the article and not for each version.
+
+## Uploading a new file version
+
+Published files are attached to galleys. Each galley has only one file. The user can change the galley file attached to the galley by using the function _change file_. 
+
+![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_change-file.png)
 
 # Display of versions at the frontend
 
