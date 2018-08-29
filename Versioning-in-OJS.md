@@ -1,10 +1,11 @@
-To allow the publication of a new version of a published article, the project [OJS-de.net](http://www.ojs-de.net/) contributes code to the OJS core. 
+To allow the publication of a new version of a published article, the project [OJS-de.net](http://www.ojs-de.net/) contributes code to the OJS core. Changes in published articles can be published in a new version.
 
-Changes in published articles can be published in a new version.
+## Documentation
+* Description of the GUI: [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS):
+* Technical description: https://pkp.sfu.ca/wiki/index.php?title=Versioning
 
-Technical description: https://pkp.sfu.ca/wiki/index.php?title=Versioning
+## Features 
 
-Features (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS)):
 * new unpublished article version can be created at the production stage via button
 * new versions will contain a copy of all relevant data of the previsous version, except the publication date
 * new versions can be edited and published when finished
@@ -16,10 +17,10 @@ Features (see [Article versioning in OJS](https://github.com/lilients/ojs/wiki/A
 * extension of the url structure to display old versions at the frontend
 * DOIs
 
-[Open tasks](https://github.com/lilients/ojs/projects/1)
+## [Open tasks](https://github.com/lilients/ojs/projects/1)
 * upate plugins and interfaces that use metadata
 
-Possible future features:
+## Possible future features:
 * display production ready files for each version
 * display diffs (compare changes on text level)
 * mark major and minor versions (versions could be handled differently e.g. display at home page)
