@@ -1,7 +1,7 @@
 To allow the publication of a new version of a published article, the project [OJS-de.net](http://www.ojs-de.net/) contributes code to the OJS core. Changes in published articles can be published in a new version.
 
 ## Documentation
-* Description of the GUI: [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS):
+* Description of the GUI [Article versioning in OJS](https://github.com/lilients/ojs/wiki/Article-versioning-in-OJS):
 * Technical description: https://pkp.sfu.ca/wiki/index.php?title=Versioning
 
 ## Features 
