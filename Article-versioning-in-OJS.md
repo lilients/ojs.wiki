@@ -1,15 +1,6 @@
-## Enabling versioning
-To enable and disable the versioning for the journal go to distribution settings and open the tab _versioning_. Disabling the  versioning will only hide the old versions at the frontend. The files will remain at the server. 
-
-![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_settings.png)
-
-You can also enter a text about the versioning, that will be displayed at about.
-
-![versioning](https://raw.githubusercontent.com/lilients/img/master/versioning_policy.png)
-
 # Create new article version
 
-If the versioning is enabled for the journal and the article has been published (scheduled for publication) a new article  version can be created at the production stage of the submission. Old versions are will be displayed in a tab view and can not be edited again.
+If an article has been published (scheduled for publication) a new article version can be created at the production stage of the submission. Old versions are will be displayed in a tab view and can not be edited again.
 
 A click on the button new version creates a new unpublished version of the article. The new version is displayed at a new tab and contains all metadata of the previous version except the publication date. The new version can be edited and published when ready.
 
