@@ -18,7 +18,7 @@ To allow the publication of a new version of a published article, the project [O
 * DOIs
 
 ## [Open tasks](https://github.com/lilients/ojs/projects/1)
-* upate plugins and interfaces that use metadata
+* update plugins and interfaces that use metadata
 
 ## Possible future features:
 * display production ready files for each version
